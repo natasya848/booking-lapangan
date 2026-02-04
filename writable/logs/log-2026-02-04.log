@@ -1,0 +1,187 @@
+CRITICAL - 2026-02-04 13:54:05 --> ErrorException: Undefined property: stdClass::$nama_siswa
+[Method: GET, Route: tampildata]
+in APPPATH\Views\tampildata.php on line 159.
+ 1 APPPATH\Views\tampildata.php(159): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$nama_siswa', 'C:\\Users\\User\\Music\\booking_lpgn\\app\\Views\\tampildata.php', 159)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\booking_lpgn\\app\\Views\\tampildata.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('tampildata', [], true)
+ 5 APPPATH\Controllers\Home.php(46): view('tampildata', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->tampildata()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\booking_lpgn\\public\\index.php')
+CRITICAL - 2026-02-04 14:04:11 --> ErrorException: Undefined property: stdClass::$nama_siswa
+[Method: GET, Route: tampildata]
+in APPPATH\Views\tampildata.php on line 159.
+ 1 APPPATH\Views\tampildata.php(159): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$nama_siswa', 'C:\\Users\\User\\Music\\booking_lpgn\\app\\Views\\tampildata.php', 159)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\booking_lpgn\\app\\Views\\tampildata.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('tampildata', [], true)
+ 5 APPPATH\Controllers\Home.php(46): view('tampildata', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->tampildata()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\booking_lpgn\\public\\index.php')
+CRITICAL - 2026-02-04 14:30:53 --> ErrorException: Attempt to read property "id_lapangan" on array
+[Method: GET, Route: manage-pengaduan/edit/2]
+in APPPATH\Views\edit_booking.php on line 18.
+ 1 APPPATH\Views\edit_booking.php(18): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "id_lapangan" on array', 'C:\\Users\\User\\Music\\booking_lpgn\\app\\Views\\edit_booking.php', 18)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\booking_lpgn\\app\\Views\\edit_booking.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('edit_booking', [], true)
+ 5 APPPATH\Controllers\ManagePengaduan.php(133): view('edit_booking', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ManagePengaduan->edit('2')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ManagePengaduan))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\booking_lpgn\\public\\index.php')
+CRITICAL - 2026-02-04 15:13:14 --> ErrorException: Undefined property: stdClass::$nama_siswa
+[Method: GET, Route: tampildata]
+in APPPATH\Views\tampildata.php on line 159.
+ 1 APPPATH\Views\tampildata.php(159): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$nama_siswa', 'C:\\Users\\User\\Music\\booking_lpgn\\app\\Views\\tampildata.php', 159)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\booking_lpgn\\app\\Views\\tampildata.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('tampildata', [], true)
+ 5 APPPATH\Controllers\Home.php(46): view('tampildata', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->tampildata()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\booking_lpgn\\public\\index.php')
+CRITICAL - 2026-02-04 15:15:15 --> Error: Class "M_group_form" not found
+[Method: GET, Route: log-activity]
+in APPPATH\Views\menu.php on line 11.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('menu', [], true)
+ 4 APPPATH\Controllers\LogActivity.php(28): view('menu')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LogActivity->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LogActivity))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\booking_lpgn\\public\\index.php')
+ERROR - 2026-02-04 15:49:56 --> mysqli_sql_exception: Column 'username' cannot be null in C:\Users\User\Music\booking_lpgn\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\User\Music\booking_lpgn\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `us...', 0)
+#1 C:\Users\User\Music\booking_lpgn\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `us...')
+#2 C:\Users\User\Music\booking_lpgn\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `us...')
+#3 C:\Users\User\Music\booking_lpgn\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `us...', Array, false)
+#4 C:\Users\User\Music\booking_lpgn\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\Users\User\Music\booking_lpgn\system\BaseModel.php(843): CodeIgniter\Model->doInsert(Array)
+#6 C:\Users\User\Music\booking_lpgn\system\Model.php(800): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\Users\User\Music\booking_lpgn\app\Controllers\User.php(48): CodeIgniter\Model->insert(Array)
+#8 C:\Users\User\Music\booking_lpgn\system\CodeIgniter.php(933): App\Controllers\User->input()
+#9 C:\Users\User\Music\booking_lpgn\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#10 C:\Users\User\Music\booking_lpgn\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\User\Music\booking_lpgn\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\User\Music\booking_lpgn\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\User\Music\booking_lpgn\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\User\Music\booking_lpgn\system\rewrite.php(44): require_once('C:\\Users\\User\\M...')
+#15 {main}
+CRITICAL - 2026-02-04 15:49:56 --> CodeIgniter\Database\Exceptions\DatabaseException: Column 'username' cannot be null
+[Method: GET, Route: user/inputuser]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `user` (`username`, `email`, `password`, `level`, `foto`) VALUES (:username:, :email:, :password:, :level:, :foto:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(843): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\User.php(48): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\User->input()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\booking_lpgn\\public\\index.php')
+CRITICAL - 2026-02-04 15:49:56 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Column 'username' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `user` (`username`, `email`, `password`, `level`, `foto`) VALUES (NULL, NULL, \'d41d8cd98f00b204e9800998ecf8427e\', NULL, NULL)')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `user` (`username`, `email`, `password`, `level`, `foto`) VALUES (NULL, NULL, \'d41d8cd98f00b204e9800998ecf8427e\', NULL, NULL)')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `user` (`username`, `email`, `password`, `level`, `foto`) VALUES (:username:, :email:, :password:, :level:, :foto:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(843): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Controllers\User.php(48): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\User->input()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\booking_lpgn\\public\\index.php')
+CRITICAL - 2026-02-04 15:49:56 --> [Caused by] mysqli_sql_exception: Column 'username' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `user` (`username`, `email`, `password`, `level`, `foto`) VALUES (NULL, NULL, \'d41d8cd98f00b204e9800998ecf8427e\', NULL, NULL)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `user` (`username`, `email`, `password`, `level`, `foto`) VALUES (NULL, NULL, \'d41d8cd98f00b204e9800998ecf8427e\', NULL, NULL)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `user` (`username`, `email`, `password`, `level`, `foto`) VALUES (NULL, NULL, \'d41d8cd98f00b204e9800998ecf8427e\', NULL, NULL)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `user` (`username`, `email`, `password`, `level`, `foto`) VALUES (:username:, :email:, :password:, :level:, :foto:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(843): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\User.php(48): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\User->input()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\booking_lpgn\\public\\index.php')
+CRITICAL - 2026-02-04 15:55:38 --> ErrorException: Undefined property: App\Controllers\User::$levelModel
+[Method: GET, Route: user/create]
+in APPPATH\Controllers\User.php on line 32.
+ 1 APPPATH\Controllers\User.php(32): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\User::$levelModel', 'C:\\Users\\User\\Music\\booking_lpgn\\app\\Controllers\\User.php', 32)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\User->create()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\booking_lpgn\\public\\index.php')
+CRITICAL - 2026-02-04 15:59:15 --> ErrorException: Undefined property: App\Controllers\User::$levelModel
+[Method: GET, Route: user/edit/55]
+in APPPATH\Controllers\User.php on line 61.
+ 1 APPPATH\Controllers\User.php(61): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\User::$levelModel', 'C:\\Users\\User\\Music\\booking_lpgn\\app\\Controllers\\User.php', 61)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\User->edit('55')
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\booking_lpgn\\public\\index.php')
+CRITICAL - 2026-02-04 15:59:53 --> ErrorException: Undefined property: stdClass::$nama_siswa
+[Method: GET, Route: tampildata]
+in APPPATH\Views\tampildata.php on line 159.
+ 1 APPPATH\Views\tampildata.php(159): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$nama_siswa', 'C:\\Users\\User\\Music\\booking_lpgn\\app\\Views\\tampildata.php', 159)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\User\\Music\\booking_lpgn\\app\\Views\\tampildata.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('tampildata', [], true)
+ 5 APPPATH\Controllers\Home.php(57): view('tampildata', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->tampildata()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\booking_lpgn\\public\\index.php')
+CRITICAL - 2026-02-04 16:50:18 --> Error: Class "App\Models\UserModel" not found
+[Method: POST, Route: register/save]
+in APPPATH\Controllers\Register.php on line 15.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Register->saveRegister()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Register))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Music\\booking_lpgn\\public\\index.php')

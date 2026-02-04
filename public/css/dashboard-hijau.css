@@ -1,0 +1,803 @@
+/* ===============================
+   🌿 DASHBOARD HIJAU SPORTY
+   =============================== */
+
+:root {
+    --hijau-utama: #16a34a;
+    --hijau-tua: #14532d;
+    --hijau-muda: #22c55e;
+    --hijau-bg: #f0fdf4;
+    --abu-lembut: #6b7280;
+}
+
+/* BODY */
+body {
+    background-color: var(--hijau-bg);
+    font-family: 'Poppins', sans-serif;
+}
+
+/* JUDUL HALAMAN */
+h3 {
+    color: var(--hijau-tua);
+}
+
+.text-muted {
+    color: var(--abu-lembut) !important;
+}
+
+/* CARD */
+.card {
+    border: none;
+    border-radius: 18px;
+    transition: 0.3s ease;
+    background: #ffffff;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.08);
+}
+
+.card h6 {
+    font-weight: 500;
+}
+
+.card h2 {
+    color: var(--hijau-tua);
+}
+
+/* WARNA ANGKA */
+.text-success { color: var(--hijau-muda) !important; }
+.text-warning { color: #facc15 !important; }
+.text-primary { color: var(--hijau-utama) !important; }
+
+/* CHART CARD TITLE */
+.card h5 {
+    color: var(--hijau-tua);
+}
+
+/* CONTAINER SPACING */
+.container {
+    max-width: 1200px;
+}
+
+/* SHADOW LEMBUT */
+.shadow-sm {
+    box-shadow: 0 6px 18px rgba(22, 163, 74, 0.12) !important;
+}
+
+/* RESPONSIVE TEXT */
+@media (max-width: 768px) {
+    h3 { font-size: 20px; }
+    .card h2 { font-size: 22px; }
+}
+
+/* ===============================
+   SIDEBAR SOCCER MENU
+   =============================== */
+
+#nav-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 260px;
+    background: linear-gradient(180deg, #14532d, #166534);
+    color: white;
+    padding: 20px 0;
+    transition: 0.3s ease;
+    z-index: 1000;
+}
+
+/* Saat collapse */
+#nav-toggle:not(:checked) ~ #nav-bar {
+    width: 80px;
+}
+
+/* HEADER MENU */
+#nav-header {
+    text-align: center;
+    padding: 10px 15px;
+}
+
+#nav-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: #bbf7d0;
+    display: block;
+    letter-spacing: 1px;
+}
+
+#nav-header hr {
+    border-color: rgba(255,255,255,0.2);
+}
+
+/* TOGGLE BUTTON */
+#nav-toggle-burger {
+    width: 22px;
+    height: 2px;
+    background: white;
+    display: inline-block;
+    position: relative;
+    margin-top: 10px;
+}
+
+#nav-toggle-burger::before,
+#nav-toggle-burger::after {
+    content: '';
+    position: absolute;
+    width: 22px;
+    height: 2px;
+    background: white;
+    left: 0;
+}
+
+#nav-toggle-burger::before { top: -6px; }
+#nav-toggle-burger::after { top: 6px; }
+
+/* MENU ITEM */
+#nav-content {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 0 10px;
+}
+
+.nav-button {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    border-radius: 10px;
+    color: #d1fae5;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.2s ease;
+}
+
+.nav-button i {
+    min-width: 20px;
+    text-align: center;
+    font-size: 16px;
+}
+
+/* HOVER MENU */
+.nav-button:hover {
+    background-color: #22c55e;
+    color: #0f172a;
+    transform: translateX(4px);
+}
+
+/* ACTIVE MENU (opsional kalau mau pakai class active) */
+.nav-button.active {
+    background-color: #16a34a;
+    color: white;
+}
+
+/* FOOTER SIDEBAR */
+#nav-footer {
+    position: absolute;
+    bottom: 10px;
+    width: 100%;
+    text-align: center;
+}
+
+/* BIAR KONTEN TIDAK KETUTUP SIDEBAR */
+body {
+    margin-left: 260px;
+    transition: margin-left 0.3s ease;
+}
+
+/* Saat collapse */
+#nav-toggle:not(:checked) ~ body {
+    margin-left: 80px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    #nav-bar {
+        left: -260px;
+    }
+    #nav-toggle:checked ~ #nav-bar {
+        left: 0;
+    }
+    body {
+        margin-left: 0;
+    }
+}
+/* ===============================
+   TABLE HIJAU SPORTY
+   =============================== */
+
+.table-hijau {
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(22, 163, 74, 0.08);
+}
+
+.table-hijau thead {
+    background: linear-gradient(90deg, #14532d, #16a34a);
+    color: white;
+}
+
+.table-hijau thead th {
+    border: none;
+    padding: 14px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.table-hijau tbody td {
+    padding: 14px;
+    border-top: 1px solid #dcfce7;
+    font-size: 14px;
+    color: #1f2937;
+}
+
+.table-hijau tbody tr:hover {
+    background-color: #f0fdf4;
+    transition: 0.2s ease;
+}
+
+/* CODE IP ADDRESS */
+.table-hijau code {
+    background-color: #dcfce7;
+    color: #14532d;
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-size: 12px;
+}
+
+/* PAGINATION HIJAU */
+.pagination .page-link {
+    border-radius: 8px;
+    margin: 0 3px;
+    color: #166534;
+    border: 1px solid #bbf7d0;
+}
+
+.pagination .page-item.active .page-link {
+    background-color: #16a34a;
+    border-color: #16a34a;
+    color: white;
+}
+
+.pagination .page-link:hover {
+    background-color: #dcfce7;
+    color: #14532d;
+}
+
+/* DROPDOWN PER PAGE */
+.form-select {
+    border-radius: 8px;
+    border: 1px solid #bbf7d0;
+}
+
+.form-select:focus {
+    border-color: #16a34a;
+    box-shadow: 0 0 0 0.2rem rgba(22, 163, 74, 0.25);
+}
+.level-badge {
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.level-badge.admin {
+    background: #14532d;
+    color: white;
+}
+
+.level-badge.customer {
+    background: #16a34a;
+    color: white;
+}
+
+.level-badge.operator {
+    background: #bbf7d0;
+    color: #14532d;
+}
+
+.level-badge.manajer {
+    background: #bbf7d0;
+    color: #14532d;
+}
+
+.dataTables_wrapper .dataTables_filter input {
+    border-radius: 8px;
+    border: 1px solid #cce3d4;
+    padding: 6px 10px;
+}
+
+.dataTables_wrapper .dataTables_length select {
+    border-radius: 8px;
+    border: 1px solid #cce3d4;
+    padding: 4px 8px;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button {
+    border-radius: 8px !important;
+    padding: 4px 10px !important;
+    margin: 2px;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button.current {
+    background: #1b8f4c !important;
+    border: none !important;
+    color: white !important;
+}
+
+.dataTables_wrapper .dataTables_info {
+    color: #2f5d3a;
+    font-weight: 500;
+}
+.btn-hijau {
+    background: #16a34a;
+    color: white;
+    border-radius: 10px;
+    padding: 8px 16px;
+    font-weight: 600;
+    border: none;
+    transition: 0.2s ease-in-out;
+}
+
+.btn-hijau:hover {
+    background: #15803d;
+    color: white;
+    transform: translateY(-1px);
+}
+/* Card utama */
+.card-hijau {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 30px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* Judul */
+.judul-halaman {
+    font-weight: 700;
+    color: #14532d;
+}
+
+.subjudul-halaman {
+    font-size: 14px;
+    color: #6b7280;
+}
+
+/* Input style */
+.input-hijau {
+    border-radius: 10px;
+    border: 1px solid #d1d5db;
+    padding: 10px 12px;
+}
+
+.input-hijau:focus {
+    border-color: #16a34a;
+    box-shadow: 0 0 0 0.15rem rgba(22,163,74,0.25);
+}
+
+/* Tombol outline */
+.btn-outline-hijau {
+    border: 2px solid #16a34a;
+    color: #16a34a;
+    border-radius: 10px;
+    padding: 8px 16px;
+    font-weight: 600;
+}
+
+.btn-outline-hijau:hover {
+    background: #16a34a;
+    color: white;
+}
+/* === TOMBOL AKSI TABEL === */
+.btn-edit {
+    background: #facc15; /* kuning sporty */
+    color: #1f2937;
+    border: none;
+    border-radius: 8px;
+    padding: 6px 10px;
+    transition: 0.2s ease;
+}
+
+.btn-edit:hover {
+    background: #eab308;
+    transform: translateY(-1px);
+}
+
+.btn-hapus {
+    background: #dc2626; /* merah tegas */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 6px 10px;
+    transition: 0.2s ease;
+}
+
+.btn-hapus:hover {
+    background: #b91c1c;
+    transform: translateY(-1px);
+}
+
+/* Biar ikon rata tengah */
+.btn-edit i,
+.btn-hapus i {
+    font-size: 14px;
+    vertical-align: middle;
+}
+.badge-pending {
+    background-color: #facc15;
+    color: #3f3f3f;
+    font-weight: 600;
+}
+
+.badge-confirmed {
+    background-color: #16a34a;
+    color: white;
+    font-weight: 600;
+}
+
+.badge-cancelled {
+    background-color: #dc2626;
+    color: white;
+    font-weight: 600;
+}
+
+.badge-completed {
+    background-color: #0ea5e9;
+    color: white;
+    font-weight: 600;
+}
+.btn-biru {
+    background: #1d4ed8;
+    color: white;
+    border-radius: 8px;
+    padding: 5px 10px;
+    font-size: 13px;
+}
+
+.btn-biru:hover {
+    background: #1e40af;
+    color: white;
+}
+.ringkasan-box{
+    background:#f0fdf4;
+    border:1px solid #bbf7d0;
+    padding:12px;
+    border-radius:8px;
+}
+/* PAGE BACKGROUND */
+.page-wrapper {
+    background: #f0fdf4;
+    min-height: 100vh;
+}
+
+/* CARD */
+.card-green {
+    border: none;
+    border-radius: 14px;
+}
+
+.card-header-green {
+    background: linear-gradient(135deg, #166534, #22c55e);
+    color: white;
+    padding: 1rem 1.5rem;
+    border-radius: 14px 14px 0 0;
+    font-weight: 600;
+}
+
+/* FORM */
+.form-green {
+    border-radius: 8px;
+    border: 1px solid #bbf7d0;
+    padding: 0.55rem 0.75rem;
+    transition: 0.2s;
+}
+
+.form-green:focus {
+    border-color: #16a34a;
+    box-shadow: 0 0 0 0.15rem rgba(34,197,94,.25);
+}
+
+.form-green.readonly {
+    background: #f0fdf4;
+    font-weight: 600;
+    color: #166534;
+}
+
+/* BUTTONS */
+.btn-green {
+    background: #16a34a;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 0.55rem 1.2rem;
+    font-weight: 600;
+}
+
+.btn-green:hover {
+    background: #15803d;
+}
+
+.btn-outline-green {
+    border: 2px solid #16a34a;
+    color: #16a34a;
+    border-radius: 8px;
+    padding: 0.5rem 1.1rem;
+    font-weight: 600;
+    background: transparent;
+}
+
+.btn-outline-green:hover {
+    background: #16a34a;
+    color: white;
+}
+/* Background halaman */
+.page-wrapper {
+    background: #f0fdf4;
+    min-height: 100vh;
+}
+
+/* Card utama */
+.card-green {
+    border: none;
+    border-radius: 14px;
+}
+
+.card-header-green {
+    background: linear-gradient(135deg, #166534, #22c55e);
+    color: white;
+    padding: 1rem 1.5rem;
+    border-radius: 14px 14px 0 0;
+    font-weight: 600;
+}
+
+/* Tabel detail booking */
+.table-green-detail {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table-green-detail td {
+    padding: 12px 14px;
+    vertical-align: middle;
+}
+
+.table-green-detail td.label {
+    width: 35%;
+    font-weight: 600;
+    background: #f0fdf4;
+    color: #166534;
+}
+
+/* Harga highlight */
+.price-highlight {
+    font-weight: 700;
+    font-size: 18px;
+    color: #16a34a;
+}
+
+/* Badge tipe lapangan */
+.badge-green-soft {
+    background: #dcfce7;
+    color: #166534;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+/* Box pembayaran */
+.payment-box {
+    background: #f9fffb;
+    border: 1px solid #bbf7d0;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.section-title {
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: #166534;
+}
+
+/* Form */
+.form-green {
+    border-radius: 8px;
+    border: 1px solid #bbf7d0;
+    padding: 0.55rem 0.75rem;
+    transition: 0.2s;
+}
+
+.form-green:focus {
+    border-color: #16a34a;
+    box-shadow: 0 0 0 0.15rem rgba(34,197,94,.25);
+}
+
+/* Tombol */
+.btn-green {
+    background: #16a34a;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 0.55rem 1.2rem;
+    font-weight: 600;
+}
+
+.btn-green:hover {
+    background: #15803d;
+}
+
+.btn-outline-green {
+    border: 2px solid #16a34a;
+    color: #16a34a;
+    border-radius: 8px;
+    padding: 0.5rem 1.1rem;
+    font-weight: 600;
+    background: transparent;
+}
+
+.btn-outline-green:hover {
+    background: #16a34a;
+    color: white;
+}
+.dashboard-card{
+    background:#FAF5F1;
+    border-radius:16px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.dashboard-title{ font-weight:700; color:#1b4332; }
+.dashboard-subtitle{ color:#6c757d; font-size:14px; }
+
+.nav-tabs-dashboard .nav-link{
+    color:#2d6a4f;
+    font-weight:500;
+}
+.nav-tabs-dashboard .nav-link.active{
+    background:#2d6a4f;
+    color:white !important;
+    border-radius:8px 8px 0 0;
+}
+
+.table-dashboard thead{
+    background:#2d6a4f;
+    color:white;
+}
+.table-dashboard tbody tr:hover{
+    background:#f1fdf6;
+}
+
+.btn-dashboard{
+    background:#2d6a4f;
+    color:white;
+    border:none;
+    padding:6px 14px;
+    border-radius:8px;
+}
+.btn-dashboard:hover{ background:#1b4332; }
+
+.btn-edit{ background:#ffc107; color:black; border:none; }
+.btn-delete{ background:#dc3545; color:white; border:none; }
+.btn-view{ background:#0dcaf0; color:white; border:none; }
+
+.badge-dashboard{
+    background:#95d5b2;
+    color:#1b4332;
+}
+/* ===== INNER CARD ===== */
+.dashboard-inner-card {
+    border: none;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+.dashboard-card-header {
+    background: linear-gradient(135deg, #16a34a, #14532d);
+    color: white;
+    border-radius: 14px 14px 0 0;
+    font-weight: 600;
+}
+
+/* ===== BREADCRUMB ===== */
+.dashboard-breadcrumb a {
+    color: #16a34a;
+    text-decoration: none;
+    font-weight: 500;
+}
+.dashboard-breadcrumb .active {
+    color: #14532d;
+    font-weight: 600;
+}
+
+/* ===== TABLE PERMISSION ===== */
+.table-permission th {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+    color: #14532d;
+}
+
+.table-permission td {
+    vertical-align: middle;
+}
+
+/* ===== CHECKBOX HIJAU ===== */
+.form-check-input:checked {
+    background-color: #16a34a;
+    border-color: #16a34a;
+}
+
+/* ===== BUTTON STYLES ===== */
+.btn-dashboard {
+    background: #16a34a;
+    color: white;
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-weight: 500;
+    border: none;
+}
+
+.btn-dashboard:hover {
+    background: #14532d;
+    color: white;
+}
+
+.btn-dashboard-outline {
+    border: 1.5px solid #16a34a;
+    color: #16a34a;
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-weight: 500;
+    background: transparent;
+}
+
+.btn-dashboard-outline:hover {
+    background: #16a34a;
+    color: white;
+}
+/* Background halaman */
+.bg-dashboard {
+    background: linear-gradient(135deg, #e8f5e9, #f1f8e9);
+    min-height: 100vh;
+}
+
+/* Card gaya dashboard */
+.card-dashboard {
+    border-radius: 14px;
+    background: #ffffff;
+}
+
+/* Warna teks utama */
+.text-dashboard {
+    color: #1b5e20;
+}
+
+/* Input style hijau lembut */
+.input-dashboard {
+    border-radius: 8px;
+    border: 1px solid #c8e6c9;
+}
+
+.input-dashboard:focus {
+    border-color: #66bb6a;
+    box-shadow: 0 0 0 0.15rem rgba(102, 187, 106, 0.25);
+}
+
+/* Tombol utama */
+.btn-dashboard {
+    background: linear-gradient(135deg, #43a047, #2e7d32);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 18px;
+    font-weight: 600;
+}
+
+.btn-dashboard:hover {
+    background: linear-gradient(135deg, #388e3c, #1b5e20);
+}
+
